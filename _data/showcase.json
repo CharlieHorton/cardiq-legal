@@ -1,54 +1,48 @@
 {
-  "priceDate": "2026-12-10",
-  "priceDateLabel": "10 December 2026",
+  "priceDate": "2026-12-11",
+  "priceDateLabel": "11 December 2026",
   "stats": {
-    "cards": "6,564",
+    "cards": "6,565",
     "sets": 146,
     "firstYear": 1999,
     "lastYear": 2026
   },
   "ticker": [
     {
-      "label": "ALAKAZAM ☆ · EX CRYSTAL GUARDIANS 99/100 · HOLO",
-      "price": "£2,469",
-      "change": "▼33.5%",
-      "up": false
-    },
-    {
-      "label": "RAYQUAZA · CALL OF LEGENDS SL10 · HOLO",
-      "price": "£1,674",
-      "change": "▲32.9%",
+      "label": "HOUNDOOM · AQUAPOLIS H11/H32 · HOLO",
+      "price": "£1,191",
+      "change": "▲41.2%",
       "up": true
     },
     {
+      "label": "CELEBI ☆ · EX CRYSTAL GUARDIANS 100/100 · HOLO",
+      "price": "£2,077",
+      "change": "▼38.5%",
+      "up": false
+    },
+    {
       "label": "ESPEON EX · EX UNSEEN FORCES 102/115 · HOLO",
-      "price": "£1,313",
-      "change": "▼32.7%",
+      "price": "£1,289",
+      "change": "▼33.2%",
       "up": false
     },
     {
       "label": "BLASTOISE · BASE SET (1ST EDITION) 2/102 · 1ST EDITION · HOLO",
-      "price": "£1,838",
-      "change": "▼32.2%",
+      "price": "£1,819",
+      "change": "▼32.9%",
       "up": false
     },
     {
-      "label": "HOUNDOOM · AQUAPOLIS H11/H32 · HOLO",
-      "price": "£1,180",
-      "change": "▲30.4%",
+      "label": "ALAKAZAM ☆ · EX CRYSTAL GUARDIANS 99/100 · HOLO",
+      "price": "£2,469",
+      "change": "▼27.3%",
+      "up": false
+    },
+    {
+      "label": "METAGROSS ☆ · EX DELTA SPECIES 113/113 · HOLO",
+      "price": "£3,911",
+      "change": "▲27.1%",
       "up": true
-    },
-    {
-      "label": "GENGAR EX · EX FIRERED & LEAFGREEN 108/112 · HOLO",
-      "price": "£2,023",
-      "change": "▼28.9%",
-      "up": false
-    },
-    {
-      "label": "DARK DRAGONITE · LEGENDARY COLLECTION 5/110 · REVERSE HOLO",
-      "price": "£1,232",
-      "change": "▼28.6%",
-      "up": false
     },
     {
       "label": "SHINING CHARIZARD · NEO DESTINY 107/105 · 1ST EDITION · HOLO",
@@ -57,21 +51,15 @@
       "up": false
     },
     {
-      "label": "TYPHLOSION · NEO GENESIS 17/111 · 1ST EDITION · HOLO",
-      "price": "£1,080",
-      "change": "▼23.8%",
+      "label": "VAPOREON ☆ · EX POWER KEEPERS 102/108 · HOLO",
+      "price": "£1,892",
+      "change": "▼25.1%",
       "up": false
     },
     {
-      "label": "LUGIA EX · EX UNSEEN FORCES 105/115 · HOLO",
-      "price": "£2,009",
-      "change": "▼22.2%",
-      "up": false
-    },
-    {
-      "label": "ROCKET'S SNORLAX EX · EX TEAM ROCKET RETURNS 104/109 · HOLO",
-      "price": "£1,503",
-      "change": "▲19.3%",
+      "label": "SHINING TYRANITAR · NEO DESTINY 113/105 · 1ST EDITION · HOLO",
+      "price": "£2,387",
+      "change": "▲19.7%",
       "up": true
     },
     {
@@ -81,10 +69,10 @@
       "up": false
     },
     {
-      "label": "VAPOREON ☆ · EX POWER KEEPERS 102/108 · HOLO",
-      "price": "£2,078",
-      "change": "▼17.7%",
-      "up": false
+      "label": "ROCKET'S SNORLAX EX · EX TEAM ROCKET RETURNS 104/109 · HOLO",
+      "price": "£1,488",
+      "change": "▲18.1%",
+      "up": true
     },
     {
       "label": "JOLTEON ☆ · EX POWER KEEPERS 101/108 · HOLO",
@@ -93,40 +81,52 @@
       "up": false
     },
     {
-      "label": "CELEBI ☆ · EX CRYSTAL GUARDIANS 100/100 · HOLO",
-      "price": "£2,814",
-      "change": "▼16.8%",
-      "up": false
-    },
-    {
       "label": "UMBREON VMAX · EVOLVING SKIES 215/203",
       "price": "£1,229",
       "change": "▲16.2%",
       "up": true
+    },
+    {
+      "label": "SHINING MEWTWO · NEO DESTINY 109/105 · 1ST EDITION · HOLO",
+      "price": "£2,546",
+      "change": "▲16.1%",
+      "up": true
+    },
+    {
+      "label": "GYARADOS · BASE SET (1ST EDITION) 6/102 · 1ST EDITION · HOLO",
+      "price": "£1,033",
+      "change": "▲15.7%",
+      "up": true
+    },
+    {
+      "label": "TREECKO ☆ · EX TEAM ROCKET RETURNS 109/109 · HOLO",
+      "price": "£3,606",
+      "change": "▼15.5%",
+      "up": false
     }
   ],
   "demo": [
     {
       "name": "Charizard",
-      "set": "Legendary Collection",
-      "number": "3/110",
-      "year": "2002",
+      "set": "Base Set (Shadowless)",
+      "number": "4/102",
+      "year": "1999",
       "rarity": "Rare Holo",
-      "finish": "Reverse Holo",
-      "image": "https://img.pulsetcg.io/cards/images/LC/charizard-3-110-reverse-holo.webp",
-      "price": 4713.28,
-      "us": 4684.22
+      "finish": "Shadowless · Holo",
+      "image": "https://img.pulsetcg.io/cards/images/bss/Charizard_4_102.webp",
+      "price": 1975.86,
+      "us": 2046.52
     },
     {
-      "name": "Umbreon ex",
-      "set": "EX Unseen Forces",
-      "number": "112/115",
-      "year": "2005",
-      "rarity": "Rare Holo ex",
+      "name": "Umbreon",
+      "set": "Aquapolis",
+      "number": "H29/H32",
+      "year": "2003",
+      "rarity": "Rare Holo",
       "finish": "Holo",
-      "image": "https://img.pulsetcg.io/cards/images/UF/Umbreon_ex_112_115.webp",
-      "price": 1571.64,
-      "us": 1596
+      "image": "https://img.pulsetcg.io/cards/images/AQ/Umbreon_H29_H32.webp",
+      "price": 1486.08,
+      "us": 1511.64
     },
     {
       "name": "Lugia ex",
@@ -136,19 +136,19 @@
       "rarity": "Rare Holo ex",
       "finish": "Holo",
       "image": "https://img.pulsetcg.io/cards/images/UF/Lugia_ex_105_115.webp",
-      "price": 2008.7,
-      "us": 2464.84
+      "price": 2013.54,
+      "us": 2344.63
     },
     {
       "name": "Mew",
       "set": "30th Celebration",
-      "number": "G/RGB",
+      "number": "R/RGB",
       "year": "2026",
       "rarity": "Promo",
       "finish": "Holo",
-      "image": "https://img.pulsetcg.io/cards/images/30C/Mew_G_RGB.webp",
-      "price": 2148.78,
-      "us": 1995.26
+      "image": "https://img.pulsetcg.io/cards/images/30C/Mew_R_RGB.webp",
+      "price": 2266.97,
+      "us": 2342.37
     },
     {
       "name": "Rayquaza",
@@ -158,19 +158,19 @@
       "rarity": "Rare Holo",
       "finish": "Holo",
       "image": "https://img.pulsetcg.io/cards/images/CL/Rayquaza_SL10.webp",
-      "price": 1674.37,
-      "us": 2051.04
+      "price": 1398.55,
+      "us": 1613.41
     },
     {
-      "name": "Gengar",
-      "set": "Legendary Collection",
-      "number": "11/110",
-      "year": "2002",
-      "rarity": "Rare Holo",
-      "finish": "Reverse Holo",
-      "image": "https://img.pulsetcg.io/cards/images/LC/gengar-11-110-reverse-holo.webp",
-      "price": 4069.07,
-      "us": 4083.54
+      "name": "Gengar ex",
+      "set": "EX FireRed & LeafGreen",
+      "number": "108/112",
+      "year": "2004",
+      "rarity": "Rare Holo ex",
+      "finish": "Holo",
+      "image": "https://img.pulsetcg.io/cards/images/RG/Gengar_ex_108_112.webp",
+      "price": 1985.52,
+      "us": 2079.68
     },
     {
       "name": "Rocket's Mewtwo ex",
@@ -191,8 +191,8 @@
       "rarity": "Rare Holo ex",
       "finish": "Holo",
       "image": "https://img.pulsetcg.io/cards/images/UF/Espeon_ex_102_115.webp",
-      "price": 1313.24,
-      "us": 1487.77
+      "price": 1289.12,
+      "us": 1326.69
     },
     {
       "name": "Blastoise",
@@ -202,7 +202,7 @@
       "rarity": "Rare Holo",
       "finish": "1st Edition · Holo",
       "image": "https://img.pulsetcg.io/cards/images/BS/Blastoise_2_102.webp",
-      "price": 1837.65,
+      "price": 1819.36,
       "us": 2120.96
     },
     {
@@ -213,8 +213,8 @@
       "rarity": "Rare Holo ex",
       "finish": "Holo",
       "image": "https://img.pulsetcg.io/cards/images/TR/Rocket_s_Snorlax_ex_104_109.webp",
-      "price": 1502.86,
-      "us": 1660.91
+      "price": 1487.9,
+      "us": 1644.39
     }
   ]
 }
