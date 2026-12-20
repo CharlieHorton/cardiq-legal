@@ -1,19 +1,13 @@
 {
-  "priceDate": "2026-12-18",
-  "priceDateLabel": "18 December 2026",
+  "priceDate": "2026-12-20",
+  "priceDateLabel": "20 December 2026",
   "stats": {
-    "cards": "6,494",
+    "cards": "6,496",
     "sets": 146,
     "firstYear": 1999,
     "lastYear": 2026
   },
   "ticker": [
-    {
-      "label": "LUGIA · CALL OF LEGENDS SL7 · HOLO",
-      "price": "£2,651",
-      "change": "▲184.2%",
-      "up": true
-    },
     {
       "label": "ESPEON EX · EX UNSEEN FORCES 102/115 · HOLO",
       "price": "£1,259",
@@ -23,7 +17,7 @@
     {
       "label": "RAYQUAZA · CALL OF LEGENDS SL10 · HOLO",
       "price": "£1,543",
-      "change": "▼33.7%",
+      "change": "▼33.0%",
       "up": false
     },
     {
@@ -41,7 +35,7 @@
     {
       "label": "ALAKAZAM ☆ · EX CRYSTAL GUARDIANS 99/100 · HOLO",
       "price": "£2,420",
-      "change": "▼27.0%",
+      "change": "▼26.8%",
       "up": false
     },
     {
@@ -52,8 +46,8 @@
     },
     {
       "label": "VAPOREON ☆ · EX POWER KEEPERS 102/108 · HOLO",
-      "price": "£1,845",
-      "change": "▼23.9%",
+      "price": "£1,830",
+      "change": "▼25.3%",
       "up": false
     },
     {
@@ -63,16 +57,16 @@
       "up": false
     },
     {
-      "label": "UMBREON EX · EX UNSEEN FORCES 112/115 · HOLO",
-      "price": "£1,510",
-      "change": "▼22.8%",
-      "up": false
-    },
-    {
       "label": "SHINING TYRANITAR · NEO DESTINY 113/105 · 1ST EDITION · HOLO",
       "price": "£2,387",
       "change": "▲22.1%",
       "up": true
+    },
+    {
+      "label": "UMBREON EX · EX UNSEEN FORCES 112/115 · HOLO",
+      "price": "£1,510",
+      "change": "▼20.3%",
+      "up": false
     },
     {
       "label": "SHINING CHARIZARD · NEO DESTINY 107/105 · 1ST EDITION · HOLO",
@@ -93,15 +87,21 @@
       "up": false
     },
     {
+      "label": "VENUSAUR · BASE SET (1ST EDITION) 15/102 · 1ST EDITION · HOLO",
+      "price": "£1,537",
+      "change": "▼17.7%",
+      "up": false
+    },
+    {
       "label": "JOLTEON ☆ · EX POWER KEEPERS 101/108 · HOLO",
       "price": "£1,857",
       "change": "▼17.7%",
       "up": false
     },
     {
-      "label": "CELEBI EX · EX UNSEEN FORCES 117/115 · HOLO",
-      "price": "£1,166",
-      "change": "▼16.4%",
+      "label": "MEW · 30TH CELEBRATION R/RGB · HOLO",
+      "price": "£2,112",
+      "change": "▼16.3%",
       "up": false
     }
   ],
@@ -119,25 +119,25 @@
     },
     {
       "name": "Umbreon",
-      "set": "Skyridge",
-      "number": "H30/H32",
-      "year": "2003",
+      "set": "Neo Discovery",
+      "number": "13/75",
+      "year": "2001",
       "rarity": "Rare Holo",
-      "finish": "Holo",
-      "image": "https://img.pulsetcg.io/cards/images/SK/Umbreon_H30_H32.webp",
-      "price": 2984.18,
-      "us": 3265.21
+      "finish": "1st Edition · Holo",
+      "image": "https://img.pulsetcg.io/cards/images/N2/Umbreon_13_75.webp",
+      "price": 2061.5,
+      "us": 2144.64
     },
     {
-      "name": "Lugia ex",
-      "set": "EX Unseen Forces",
-      "number": "105/115",
-      "year": "2005",
-      "rarity": "Rare Holo ex",
+      "name": "Lugia",
+      "set": "Call of Legends",
+      "number": "SL7",
+      "year": "2011",
+      "rarity": "Rare Holo",
       "finish": "Holo",
-      "image": "https://img.pulsetcg.io/cards/images/UF/Lugia_ex_105_115.webp",
-      "price": 1904.3,
-      "us": 2017.7
+      "image": "https://img.pulsetcg.io/cards/images/CL/Lugia_SL7.webp",
+      "price": 2677.49,
+      "us": 2612.54
     },
     {
       "name": "Mew",
@@ -148,18 +148,18 @@
       "finish": "Holo",
       "image": "https://img.pulsetcg.io/cards/images/30C/Mew_B_RGB.webp",
       "price": 2212.39,
-      "us": 2114.74
+      "us": 2196.4
     },
     {
       "name": "Rayquaza",
-      "set": "Call of Legends",
-      "number": "SL10",
-      "year": "2011",
+      "set": "EX Emerald",
+      "number": "9/106",
+      "year": "2005",
       "rarity": "Rare Holo",
-      "finish": "Holo",
-      "image": "https://img.pulsetcg.io/cards/images/CL/Rayquaza_SL10.webp",
-      "price": 1543.27,
-      "us": 1646
+      "finish": "Reverse Holo",
+      "image": "https://img.pulsetcg.io/cards/images/ex9/rayquaza-9-106-expansion-stamp-holo-ex-emerald-stamp.webp",
+      "price": 1563.39,
+      "us": 1693.6
     },
     {
       "name": "Gengar ex",
@@ -169,8 +169,8 @@
       "rarity": "Rare Holo ex",
       "finish": "Holo",
       "image": "https://img.pulsetcg.io/cards/images/RG/Gengar_ex_108_112.webp",
-      "price": 2031.69,
-      "us": 2235.46
+      "price": 2031.66,
+      "us": 2128.85
     },
     {
       "name": "Mewtwo",
@@ -180,7 +180,7 @@
       "rarity": "Rare Holo",
       "finish": "1st Edition · Holo",
       "image": "https://img.pulsetcg.io/cards/images/BS/Mewtwo_10_102.webp",
-      "price": 1337.68,
+      "price": 1285.23,
       "us": 1347.02
     },
     {
@@ -206,15 +206,15 @@
       "us": 2142.28
     },
     {
-      "name": "Gyarados",
+      "name": "Venusaur",
       "set": "Base Set (1st Edition)",
-      "number": "6/102",
+      "number": "15/102",
       "year": "1999",
       "rarity": "Rare Holo",
       "finish": "1st Edition · Holo",
-      "image": "https://img.pulsetcg.io/cards/images/BS/Gyarados_6_102.webp",
-      "price": 1130.79,
-      "us": 1151.26
+      "image": "https://img.pulsetcg.io/cards/images/BS/Venusaur_15_102.webp",
+      "price": 1536.64,
+      "us": 1539.41
     }
   ]
 }
